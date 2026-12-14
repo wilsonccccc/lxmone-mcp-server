@@ -1,6 +1,6 @@
 ---
 name: lxmone-multimodal
-description: Generate AI videos (Seedance 2.5, Wan 3.0, MiniMax H3, Kling 4.0) and images (GPT Image 2, Seedream 5.0 Pro) via the unified lxmone.xyz multimodal API gateway. Use when the user asks to generate/edit images or videos, list available multimodal models, or check video task progress using lxmone.xyz.
+description: Generate AI videos (Seedance 2.5, Wan 3.0, MiniMax H3) and images (GPT Image 2, Seedream 5.0 Pro, Nano Banana) via the unified lxmone.xyz multimodal API gateway with live catalog discovery. Use when the user asks to generate/edit images or videos, list available multimodal models, or check video task progress using lxmone.xyz.
 ---
 
 # lxmone.xyz Multimodal Video & Image Skill

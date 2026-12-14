@@ -98,13 +98,13 @@ var FALLBACK_MODELS = [
     capabilities: { resolutions: ["720p"], min_seconds: 2, max_seconds: 15, reference_images: true }
   },
   {
-    name: "kling-4.0",
+    name: "minimax-h3-30s",
     purpose: "video",
-    family: "kling",
+    family: "minimax-h3",
     protocol_id: "async-video-videos",
     available: true,
-    description: "Kling 4.0 (3-30s, public HTTPS URL references)",
-    capabilities: { resolutions: ["720p", "1080p"], min_seconds: 3, max_seconds: 30, reference_images: true }
+    description: "MiniMax H3 30s two-segment native audio-video (720p)",
+    capabilities: { resolutions: ["720p"], fixed_seconds: [30], reference_images: true }
   },
   {
     name: "gpt-image-2",

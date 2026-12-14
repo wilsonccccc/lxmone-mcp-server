@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/lxmone-mcp-server.svg)](https://www.npmjs.com/package/lxmone-mcp-server)
 
-**MCP Server & Agent Skill (2-in-1) for unified AI video & image generation via [lxmone.xyz](https://lxmone.xyz/) (万有引力 API)** — let Claude Desktop, Cursor, Claude Code, Windsurf, or Cherry Studio generate videos with **Seedance 2.5, Wan 3.0, MiniMax H3, Kling 4.0, Grok Imagine Video** and images with **GPT Image 2, Seedream 5.0 Pro, Nano Banana** in one sentence.
+**MCP Server & Agent Skill (2-in-1) for unified AI video & image generation via [lxmone.xyz](https://lxmone.xyz/) (万有引力 API)** — let Claude Desktop, Cursor, Claude Code, Windsurf, or Cherry Studio generate videos with **Seedance 2.5, Wan 3.0, MiniMax H3, Grok Imagine Video** and images with **GPT Image 2, Seedream 5.0 Pro, Nano Banana** in one sentence (with live model catalog sync).
 
 > 🔑 **Create Account & Get API Key (Pay-as-you-go · Alipay & USDT/USDC):** [https://lxmone.xyz/register](https://lxmone.xyz/register) · 📖 **API Docs (EN/ZH):** [https://lxmone.xyz/docs/](https://lxmone.xyz/docs/) · 🧩 **Live Model Plaza:** [https://lxmone.xyz/model-plaza](https://lxmone.xyz/model-plaza)  
 > 🎬 **Want a visual infinite canvas for multi-shot AI short dramas & e-commerce workflows?** Try **[WanYou Studio / 万有影力 (wyyl.pro)](https://wyyl.pro/)** ([Workflow Guides](https://wyyl.pro/guides/)).
@@ -96,7 +96,7 @@ Visit our listing on the [Glama MCP Server Directory](https://glama.ai/mcp/serve
 `lxmone-mcp-server` 是面向 **万有引力 API（[https://lxmone.xyz/](https://lxmone.xyz/)）** 的开源 MCP Server 与 Agent Skill 二合一接入包：
 
 1. 在 [https://lxmone.xyz/](https://lxmone.xyz/) 获取 API Key（`sk-...`），配置到 `LXMONE_API_KEY` 环境变量即可使用（默认底座地址已指向 `https://lxmone.xyz/v1`）。
-2. 自动适配 `Seedance 2.5`（原生 `assets` + 本地图片自动转 base64 + 自动补全 `@image1` 提示词引用）、`Wan 3.0`、`MiniMax H3`（首尾帧/原生对白音效）、`Kling 4.0` 以及 `GPT Image 2` / `Seedream 5.0 Pro` 生图与多图编辑协议。
+2. 自动适配 `Seedance 2.5`（原生 `assets` + 本地图片自动转 base64 + 自动补全 `@image1` 提示词引用）、`Wan 3.0`、`MiniMax H3`（首尾帧/原生对白音效）以及 `GPT Image 2` / `Seedream 5.0 Pro` / `Nano Banana` 生图与多图编辑协议，并通过 `https://lxmone.xyz/api/v1/docs/model-catalog` 免密钥实时同步最新上下架模型。
 3. 如果需要多人协作或可视化的多镜短剧/电商无限画布工作台，推荐配合 **[万有影力（https://wyyl.pro/）](https://wyyl.pro/)** 使用。
 
 ---
